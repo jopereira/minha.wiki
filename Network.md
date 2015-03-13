@@ -1,5 +1,3 @@
-# Documentation for the network simulation.
-
 ## Overview
 
 The network in Minha is an abstract model of a local area network with a limited shared bandwidth. It is implemented by the following components:

@@ -1,5 +1,3 @@
-# How application code is transformed into simulation models.
-
 ## Loader overview
 
 Minha uses a separate class-loader for each host instance for two

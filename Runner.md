@@ -1,5 +1,3 @@
-# Documentation for the Runner tool.
-
 ## Deployment
 
 The deployment process of a distributed application is straightforward.

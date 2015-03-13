@@ -1,5 +1,3 @@
-# Documentation for the parallel simulation
-
 ## Overview
 
 Minha is based on an event-based parallel simulation kernel. In short, the simulation runs on multiple loosely synchronized timelines as follows:

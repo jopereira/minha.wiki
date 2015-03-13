@@ -1,5 +1,3 @@
-# Documentation for the Minha platform.
-
 ## Building
 
 To build Minha you need Java version 8 and Apache Maven. Then:
@@ -18,9 +16,9 @@ This compiles also a thread-local high precision timer that provides an accurate
 
 The Minha platform can be used in two ways:
 
- 1. To run standalone Java applications (i.e. classes with a main method) using the [Runner] tool.
+ 1. To run standalone Java applications (i.e. classes with a main method) using the [[Runner]] tool.
 
- 1. To run standalone or partial Java programs using the [API]. This is most useful for automated testing.
+ 1. To run standalone or partial Java programs using the [[API]]. This is most useful for automated testing.
 
 *WARNING*: Minha is currently in early development stages and models are incomplete. You should expect some unsupported API classes and methods. These usually turn up as:
 

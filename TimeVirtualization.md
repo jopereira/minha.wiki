@@ -1,5 +1,3 @@
-# Documentation for time virtualization.
-
 ## Overview
 
 Minha is based on a simple event-driven simulation kernel. Each event is specified by subclassing from Event and implementing run(). This method runs to completion at some given simulation time and manipulates model state. This straighforward simulation kernel is then enhanced with two features:

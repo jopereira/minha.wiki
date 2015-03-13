@@ -1,5 +1,3 @@
-# Programmer's Interface.
-
 ## Quick Start
 
 Running a standalone Java program in the Minha platform using the  API is as simple as:
