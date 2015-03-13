@@ -8,7 +8,9 @@ To build Minha you need Java version 8 and Apache Maven. Then:
     
  1. Run Maven:
 
-		mvn package
+		mvn package install
+
+	See tools/target/minha-tools-X.X-bin.zip for a binary distribution.
 
 This compiles also a thread-local high precision timer that provides an accurate cost of instructions actually executed by the current thread. This timer is currently available only on Linux systems.
 
