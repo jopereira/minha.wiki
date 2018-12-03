@@ -2,10 +2,10 @@
 
 Running a standalone Java program in the Minha platform using the  API is as simple as:
 
-	World world = new World();
+	World world = new Simulation();
 	Host host = world.createHost();
 	Process proc = host.createProcess();
-	Entry<Main> e =proc.createEntry();
+	Entry<Main> e = proc.createEntry();
 	
 	e.call().main("test.Main", "arg0", "arg1");
 	
@@ -96,7 +96,7 @@ These modes will persist after being set for all future invocations. If relative
 
 A simulation container is not thread safe and should not be reentered through any of the associated objects, i.e., the `World`, `Host`'s, or `Entry<...>`'s. Scheduling concurrent entry invocations within the simulation container can only be achieved with asynchronous invocations. This is as simple as using `queue()` instead of `call()`:
 
-	World world = new World();
+	World world = new Simulation();
 	Host host = world.createHost();
 	Process proc = host.createProcess();
 	Entry<Main> e1 = proc.createEntry(...);
@@ -149,7 +149,7 @@ Note the following restrictions:
 
 Such interface and implementation can then be used as follows:
 
-	World world = new World();
+	World world = new Simulation();
 	Host host = world.createHost();
 	Process proc = host.createProcess();
 	Entry<MyInterface> e = proc.createEntry(MyInterface.class, MyImpl.class. getName());
@@ -176,7 +176,7 @@ Callbacks obey the following rules:
  
 Callbacks can also be invoked synchronously:
 
-	World world = new World();
+	World world = new Simulationd();
 	Host host = world.createHost();
 	Entry<MyInterface> e1 = proc.createEntry(MyInterface.class, MyImpl.class. getName());
 	final Entry<MyInterface> e2 = Proc.createEntry(...);
@@ -206,7 +206,7 @@ Finally, simulated CPU overhead and round-trip delays can be set on the exit obj
 
 Creating a number of identical entry objects, each for a different process in its own host in a distributed system can easily be accomplished with utility methods in the container. For instance, 10 nodes all executing the same:
 
-	World world = new World();
+	World world = new Simulation();
 	Entry<Main>[] e = world.createEntries(10);
 	
 	for(int i=0; i<e.length; i++)
